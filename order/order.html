@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commander — SYZ</title>
+    <meta
+      name="description"
+      content="Commander My Plot 
+      Twist par SYZ."
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="order.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <header class="header scrolled">
+      <div class="container nav">
+        <a href="../index.html" class="logo-wrap">
+          <div class="logo-box">
+            <img src="../assets/logo.jpeg" alt="SYZ.THEBRAND Logo" class="logo-img" />
+          </div>
+          <div class="logo-text">
+            <span class="brand-name">SYZ</span>
+            <span class="brand-sub">Order page</span>
+          </div>
+        </a>
+
+        <a href="../index.html" class="btn btn-secondary mobile-back-btn">Retour</a>
+      </div>
+    </header>
+
+    <main class="order-page">
+      <section class="section">
+        <div class="container order-layout">
+          <div class="order-summary reveal active">
+            <p class="section-tag">Commander maintenant</p>
+            <h1>My Plot Twist</h1>
+            <p class="order-lead">
+              Complète tes coordonnées pour préparer ta commande.
+            </p>
+
+            <div class="product-card">
+              <div class="product-image-wrap">
+                <img
+                  src="../assets/booka.png"
+                  alt="My Plot Twist Journal"
+                  class="product-image"
+                />
+              </div>
+
+              <div class="product-info">
+                <h2>My Plot Twist</h2>
+                <p>A guided transformation journal by SYZ.THEBRAND</p>
+
+                <div class="price-row">
+                  <span class="price-label">Prix unitaire</span>
+                  <span class="price-value">38.00 dinar</span>
+                </div>
+
+                <ul class="product-points">
+                  <li>Break old patterns</li>
+                  <li>Gain emotional clarity</li>
+                  <li>Strengthen self-discipline</li>
+                  <li>Take intentional action</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="order-form-box reveal active">
+            <p class="section-tag">Formulaire</p>
+            <h2>Informations client</h2>
+            <p class="form-intro">
+              Remplis le formulaire ci-dessous pour envoyer ta demande.
+            </p>
+
+            <form id="orderForm" class="order-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="fullname">Nom complet</label>
+                  <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Ex: Syrine Zitouni"
+                    required
+                  />
+                  <small class="field-error"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Téléphone</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Ex: 53768087"
+                    required
+                  />
+                  <small class="field-error"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="city">Ville</label>
+                  <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    placeholder="Ex: Tunis"
+                    required
+                  />
+                  <small class="field-error"></small>
+                </div>
+
+                <div class="form-group">
+                      <label for="quantity">Quantité</label>
+                      <input
+                        type="number"
+                        id="quantity"
+                        name="quantity"
+                        min="1"
+                        step="1"
+                        inputmode="numeric"
+                        value="1"
+                        required
+                      />
+                      <small class="field-error"></small>
+                </div>
+
+              <div class="form-group">
+                <label for="address">Adresse</label>
+                <input
+                  type="text"
+                  id="address"
+                  name="address"
+                  placeholder="Ex: Rue, quartier, maison..."
+                  required
+                />
+                <small class="field-error"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="notes">Remarque</label>
+                <textarea
+                  id="notes"
+                  name="notes"
+                  rows="4"
+                  placeholder="Ex: appeler avant la livraison"
+                ></textarea>
+              </div>
+
+              <div class="order-total-box">
+                <div>
+                  <span class="total-label">Total</span>
+                  <strong id="totalPrice">38.00 dinar</strong>
+                </div>
+                <span class="total-qty" id="totalQty">1 article</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+                Envoyer la commande
+              </button>
+
+              <div class="form-message success-message" id="successMessage">
+                Merci ✨ Ta demande est prête.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="../js/main.js"></script>
+    <script src="order.js"></script>
+  </body>
+</html>
