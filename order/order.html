@@ -4,22 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Commander — SYZ</title>
-    <meta
-      name="description"
-      content="Commander My Plot 
-      Twist par SYZ."
-    />
+    <meta name="description" content="Commander My Plot Twist par SYZ." />
+    <meta name="theme-color" content="#170813" />
+    <link rel="icon" href="../assets/logo.jpeg" />
+    <link rel="preload" href="../fonts/Gloock.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="../fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js");</script>
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="order.css" />
   </head>
   <body>
-    <div class="bg-orb orb-1"></div>
-    <div class="bg-orb orb-2"></div>
-    <div class="bg-orb orb-3"></div>
+    <a class="skip-link" href="#orderForm">Aller au formulaire</a>
 
     <header class="header scrolled">
       <div class="container nav">
-        <a href="../index.html" class="logo-wrap">
+        <a href="../index.html" class="logo-wrap" aria-label="SYZ — retour à l’accueil">
           <div class="logo-box">
             <img src="../assets/logo.jpeg" alt="SYZ.THEBRAND Logo" class="logo-img" />
           </div>
@@ -34,10 +33,10 @@
     </header>
 
     <main class="order-page">
-      <section class="section">
+      <section class="section on-paper">
         <div class="container order-layout">
-          <div class="order-summary reveal active">
-            <p class="section-tag">Commander maintenant</p>
+          <div class="summary">
+            <p class="summary-tag">Commander maintenant</p>
             <h1>My Plot Twist</h1>
             <p class="order-lead">
               Complète tes coordonnées pour préparer ta commande.
@@ -49,6 +48,8 @@
                   src="../assets/booka.png"
                   alt="My Plot Twist Journal"
                   class="product-image"
+                  width="1024"
+                  height="1536"
                 />
               </div>
 
@@ -71,8 +72,7 @@
             </div>
           </div>
 
-          <div class="order-form-box reveal active">
-            <p class="section-tag">Formulaire</p>
+          <div class="order-form-box">
             <h2>Informations client</h2>
             <p class="form-intro">
               Remplis le formulaire ci-dessous pour envoyer ta demande.
@@ -87,9 +87,10 @@
                     id="fullname"
                     name="fullname"
                     placeholder="Ex: Your full name"
+                    autocomplete="name"
                     required
                   />
-                  <small class="field-error"></small>
+                  <small class="field-error" id="fullname-error"></small>
                 </div>
 
                 <div class="form-group">
@@ -99,9 +100,11 @@
                     id="phone"
                     name="phone"
                     placeholder="Ex: xx xxx xxx"
+                    inputmode="tel"
+                    autocomplete="tel"
                     required
                   />
-                  <small class="field-error"></small>
+                  <small class="field-error" id="phone-error"></small>
                 </div>
 
                 <div class="form-group">
@@ -111,25 +114,31 @@
                     id="city"
                     name="city"
                     placeholder="Ex: Tunis"
+                    autocomplete="address-level2"
                     required
                   />
-                  <small class="field-error"></small>
+                  <small class="field-error" id="city-error"></small>
                 </div>
 
                 <div class="form-group">
-                      <label for="quantity">Quantité</label>
-                      <input
-                        type="number"
-                        id="quantity"
-                        name="quantity"
-                        min="1"
-                        step="1"
-                        inputmode="numeric"
-                        value="1"
-                        required
-                      />
-                      <small class="field-error"></small>
+                  <label for="quantity">Quantité</label>
+                  <div class="qty">
+                    <button type="button" class="qty-btn" id="qtyMinus" aria-label="Diminuer la quantité">−</button>
+                    <input
+                      type="number"
+                      id="quantity"
+                      name="quantity"
+                      min="1"
+                      step="1"
+                      inputmode="numeric"
+                      value="1"
+                      required
+                    />
+                    <button type="button" class="qty-btn" id="qtyPlus" aria-label="Augmenter la quantité">+</button>
+                  </div>
+                  <small class="field-error" id="quantity-error"></small>
                 </div>
+              </div>
 
               <div class="form-group">
                 <label for="address">Adresse</label>
@@ -138,13 +147,14 @@
                   id="address"
                   name="address"
                   placeholder="Ex: Rue, quartier, maison..."
+                  autocomplete="street-address"
                   required
                 />
-                <small class="field-error"></small>
+                <small class="field-error" id="address-error"></small>
               </div>
 
               <div class="form-group">
-                <label for="notes">Remarque</label>
+                <label for="notes">Remarque <span class="optional">(facultatif)</span></label>
                 <textarea
                   id="notes"
                   name="notes"
@@ -165,8 +175,11 @@
                 Envoyer la commande
               </button>
 
-              <div class="form-message success-message" id="successMessage">
-                Merci ✨ Ta demande est prête on va vous contacter bien taut.
+              <div class="form-message success-message" id="successMessage" role="status">
+                Merci ✨ Ta demande est envoyée, on te contacte très bientôt.
+              </div>
+              <div class="form-message error-message" id="errorMessage" role="alert">
+                Erreur technique. Réessaie plus tard ou écris-nous sur WhatsApp.
               </div>
             </form>
           </div>

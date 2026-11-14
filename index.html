@@ -8,23 +8,29 @@
       name="description"
       content="My Plot Twist by SYZ — un guided transformation journal premium pour la femme qui veut évoluer avec clarté, discipline et intention."
     />
+    <meta name="theme-color" content="#170813" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SYZ — My Plot Twist" />
+    <meta property="og:description" content="Un guided transformation journal pour la femme qui refuse de rester bloquée dans la même version d’elle-même." />
+    <meta property="og:image" content="https://mohamedaminebenmasseoud.github.io/My-Plot-Twist-by-SYZ/assets/booka.png" />
+    <link rel="icon" href="assets/logo.jpeg" />
+    <link rel="preload" href="fonts/Gloock.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/Figtree.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js");</script>
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
-    <div class="loader" id="loader">
+    <a class="skip-link" href="#home">Aller au contenu</a>
+
+    <div class="loader" id="loader" aria-hidden="true">
       <div class="loader-inner">
         <span class="loader-brand">SYZ</span>
       </div>
     </div>
 
-    <div class="bg-orb orb-1"></div>
-    <div class="bg-orb orb-2"></div>
-    <div class="bg-orb orb-3"></div>
-    <div class="bg-orb orb-4"></div>
-
     <header class="header" id="header">
       <div class="container nav">
-        <a href="#home" class="logo-wrap">
+        <a href="#home" class="logo-wrap" aria-label="SYZ — retour à l’accueil">
           <div class="logo-box">
             <img src="assets/logo.jpeg" alt="SYZ.THEBRAND Logo" class="logo-img" />
           </div>
@@ -34,7 +40,7 @@
           </div>
         </a>
 
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Navigation principale">
           <a href="#about">About</a>
           <a href="#journal">Journal</a>
           <a href="#testimonials">Témoignages</a>
@@ -70,12 +76,12 @@
     </header>
 
     <main id="home">
-      <section class="hero section">
+      <!-- HERO -->
+      <section class="hero">
         <div class="container hero-grid">
-          <div class="hero-text reveal">
-            <span class="badge">Modern • Feminine • Premium • Transformative</span>
+          <div class="hero-text">
             <h1>
-              Your <span>plot twist</span><br />
+              Your plot twist<br />
               begins here.
             </h1>
             <p>
@@ -89,36 +95,33 @@
               <a href="#contact" class="btn btn-secondary">Nous contacter</a>
             </div>
 
-            <div class="hero-stats">
-              <div class="stat-card">
-                <h3>01</h3>
-                <p>Break old patterns</p>
-              </div>
-              <div class="stat-card">
-                <h3>02</h3>
-                <p>Gain emotional clarity</p>
-              </div>
-              <div class="stat-card">
-                <h3>03</h3>
-                <p>Take intentional action</p>
-              </div>
-            </div>
+            <ol class="steps">
+              <li><span class="step-n">01</span>Break old patterns</li>
+              <li><span class="step-n">02</span>Gain emotional clarity</li>
+              <li><span class="step-n">03</span>Take intentional action</li>
+            </ol>
           </div>
 
-          <div class="hero-book reveal delay-2">
-            <div class="book-frame">
+          <div class="hero-book">
+            <div class="book">
+              <div class="book-frame">
+                <img src="assets/booka.png" alt="My Plot Twist Journal" width="1024" height="1536" />
+              </div>
               <div class="price-badge">38.00 dinar</div>
-              <img src="assets/booka.png" alt="My Plot Twist Journal" />
             </div>
           </div>
         </div>
       </section>
 
-      <section id="about" class="section">
-        <div class="container two-cols">
-          <div class="card reveal">
+      <!-- ABOUT -->
+      <section id="about" class="section on-paper">
+        <div class="container about-grid">
+          <div class="reveal">
             <p class="section-tag">The brand story</p>
             <h2>Une marque qui accompagne la transformation intérieure.</h2>
+          </div>
+
+          <div class="about-body reveal delay-1">
             <p>
               SYZ construit un univers féminin, moderne et puissant
               autour de l’évolution personnelle. Son journal
@@ -126,11 +129,7 @@
               elles-mêmes, casser leurs anciens schémas et avancer vers une
               identité plus alignée.
             </p>
-          </div>
-
-          <div class="card soft-pink reveal delay-1">
-            <p class="section-tag">Brand essence</p>
-            <ul class="check-list">
+            <ul class="check-list" aria-label="L’essence de la marque">
               <li>Esthétique premium et élégante</li>
               <li>Transformation personnelle guidée</li>
               <li>Clarté, discipline et alignement</li>
@@ -140,17 +139,15 @@
         </div>
       </section>
 
-      <section id="journal" class="section">
+      <!-- JOURNAL -->
+      <section id="journal" class="section on-paper band-wash">
         <div class="container center-head reveal">
-          <p class="section-tag">Featured product</p>
           <h2>My Plot Twist</h2>
-          <p class="section-subtitle">
-            This is not a diary. This is a decision.
-          </p>
+          <p class="section-subtitle">This is not a diary. This is a decision.</p>
         </div>
 
         <div class="container journal-grid">
-          <div class="card reveal">
+          <div class="journal-text">
             <h3>Pour qui ?</h3>
             <p>
               Pour l’overthinker. Pour la dreamer. Pour la femme qui sait qu’elle
@@ -159,7 +156,7 @@
             </p>
           </div>
 
-          <div class="card reveal delay-1">
+          <div class="journal-text">
             <h3>Ce qu’il apporte</h3>
             <p>
               Des prompts puissants, des exercices de réflexion, de self-awareness
@@ -168,118 +165,101 @@
             </p>
           </div>
 
-          <div class="card highlight-card reveal delay-2">
-            <p class="section-tag">Prix</p>
-            <h3 class="price-title">38.00 dinar</h3>
-            <p>
-              Un investissement dans ta prochaine version. Simple, accessible,
-              puissant.
-            </p>
+          <div class="price-card">
+            <p class="price-card-label">Prix</p>
+            <p class="price-title">38.00 dinar</p>
+            <p>Un investissement dans ta prochaine version. Simple, accessible, puissant.</p>
             <a href="order/order.html" class="btn btn-primary full-btn">Commander maintenant</a>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <!-- BENEFITS -->
+      <section class="section on-paper">
         <div class="container center-head reveal">
-          <p class="section-tag">Benefits</p>
           <h2>Ce que le journal t’aide à faire</h2>
         </div>
 
         <div class="container cards-grid">
-          <article class="feature-card reveal">
+          <article class="feature-card">
             <h3>Break old patterns</h3>
             <p>Sortir des schémas qui te bloquent et reprendre le contrôle.</p>
           </article>
 
-          <article class="feature-card reveal delay-1">
+          <article class="feature-card">
             <h3>Rebuild your mindset</h3>
             <p>Créer un nouvel état d’esprit plus fort, plus clair, plus aligné.</p>
           </article>
 
-          <article class="feature-card reveal delay-2">
+          <article class="feature-card">
             <h3>Gain emotional clarity</h3>
             <p>Mieux comprendre tes émotions et tes vrais besoins.</p>
           </article>
 
-          <article class="feature-card reveal">
+          <article class="feature-card">
             <h3>Strengthen self-discipline</h3>
             <p>Développer des habitudes plus solides et intentionnelles.</p>
           </article>
 
-          <article class="feature-card reveal delay-1">
+          <article class="feature-card">
             <h3>Redefine your identity</h3>
             <p>Redessiner la version de toi que tu veux vraiment incarner.</p>
           </article>
 
-          <article class="feature-card reveal delay-2">
+          <article class="feature-card">
             <h3>Take intentional action</h3>
             <p>Transformer la réflexion en décisions concrètes et durables.</p>
           </article>
         </div>
       </section>
 
-      <section id="testimonials" class="section">
+      <!-- TESTIMONIALS -->
+      <section id="testimonials" class="section on-paper band-sage">
         <div class="container center-head reveal">
-          <p class="section-tag">Témoignages</p>
           <h2>Ce que les clientes ressentent</h2>
         </div>
 
         <div class="container testimonials-grid">
-          <div class="testimonial-card reveal">
-            <div class="stars">★★★★★</div>
-            <p>
-              “Ce journal m’a aidée à voir plus clair dans ma vie. Je me sens
-              plus disciplinée, plus alignée et plus confiante.”
-            </p>
-            <h4>Amira</h4>
-          </div>
+          <figure class="testimonial-card featured">
+            <div class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>
+              <p>
+                “Ce journal m’a aidée à voir plus clair dans ma vie. Je me sens
+                plus disciplinée, plus alignée et plus confiante.”
+              </p>
+            </blockquote>
+            <figcaption>Amira</figcaption>
+          </figure>
 
-          <div class="testimonial-card reveal delay-1">
-            <div class="stars">★★★★★</div>
-            <p>
-              “J’adore l’énergie du livre. Il est beau, inspirant, et les
-              questions poussent vraiment à réfléchir.”
-            </p>
-            <h4>Yasmine</h4>
-          </div>
+          <figure class="testimonial-card">
+            <div class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>
+              <p>
+                “J’adore l’énergie du livre. Il est beau, inspirant, et les
+                questions poussent vraiment à réfléchir.”
+              </p>
+            </blockquote>
+            <figcaption>Yasmine</figcaption>
+          </figure>
 
-          <div class="testimonial-card reveal delay-2">
-            <div class="stars">★★★★★</div>
-            <p>
-              “Ce n’est pas juste un carnet. C’est une vraie expérience. On sent
-              que c’est pensé pour aider une femme à évoluer.”
-            </p>
-            <h4>Nour</h4>
-          </div>
+          <figure class="testimonial-card">
+            <div class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>
+              <p>
+                “Ce n’est pas juste un carnet. C’est une vraie expérience. On sent
+                que c’est pensé pour aider une femme à évoluer.”
+              </p>
+            </blockquote>
+            <figcaption>Nour</figcaption>
+          </figure>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container social-box reveal">
-          <p class="section-tag">Social media</p>
-          <h2>Retrouve la marque sur les réseaux</h2>
-          <p>
-            Ajoute ici tes vrais liens Instagram et TikTok pour renforcer la
-            confiance et les ventes.
-          </p>
-
-          <div class="social-actions">
-            <a href="https://www.instagram.com/syz.thebrand/" target="_blank" class="btn btn-instagram">
-              Instagram
-            </a>
-            <a href="https://www.tiktok.com/@syz.thebrand?_r=1&_t=ZS-93wTc2RNNvc&fbclid=PAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnQ9EEp03cbyBhHZGI4eQ5wX4l9-awRUz7hR1UJ9KitMCGIZHch0COuhw_-zU_aem_bcJABtsPgDTEh8x85mzdvw" target="_blank" class="btn btn-tiktok">
-              TikTok
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
+      <!-- BRAND MESSAGE -->
+      <section class="quote-band">
         <div class="container quote-box reveal">
-          <p class="section-tag">Brand message</p>
           <h2>
-            Sometimes the biggest glow-up isn’t external.
+            Sometimes the biggest <span class="nowrap">glow-up</span> isn’t external.
             <span>It’s internal.</span>
           </h2>
           <p>
@@ -289,19 +269,19 @@
         </div>
       </section>
 
-      <section id="faq" class="section">
+      <!-- FAQ -->
+      <section id="faq" class="section on-paper">
         <div class="container center-head reveal">
-          <p class="section-tag">FAQ</p>
           <h2>Questions fréquentes</h2>
         </div>
 
         <div class="container faq-list">
-          <details class="faq-item reveal">
+          <details class="faq-item">
             <summary>Quel est le prix du journal ?</summary>
             <p>Le prix de My Plot Twist est de <strong>38.00 dinar</strong>.</p>
           </details>
 
-          <details class="faq-item reveal delay-1">
+          <details class="faq-item">
             <summary>À qui s’adresse ce journal ?</summary>
             <p>
               Il s’adresse à la femme qui veut plus de clarté, de discipline,
@@ -309,15 +289,16 @@
             </p>
           </details>
 
-          <details class="faq-item reveal delay-2">
+          <details class="faq-item">
             <summary>Comment commander ?</summary>
             <p>
-              Tu peux commander via la page de commande, puis plus tard y ajouter
-              paiement, formulaire et livraison.
+              Remplis le formulaire de la page de commande avec ton nom, ton
+              téléphone, ta ville et ton adresse. SYZ te contacte ensuite pour
+              la suite. Tu peux aussi écrire directement sur WhatsApp.
             </p>
           </details>
 
-          <details class="faq-item reveal">
+          <details class="faq-item">
             <summary>Est-ce une bonne idée de cadeau ?</summary>
             <p>
               Oui, c’est un très beau cadeau pour une femme qui aime le
@@ -327,10 +308,27 @@
         </div>
       </section>
 
-      <section id="contact" class="section">
+      <!-- SOCIAL -->
+      <section class="section on-paper social-section">
+        <div class="container social-box reveal">
+          <h2>Retrouve SYZ sur les réseaux</h2>
+          <p>Suis la marque sur Instagram et TikTok.</p>
+
+          <div class="social-actions">
+            <a href="https://www.instagram.com/syz.thebrand/" target="_blank" rel="noopener noreferrer" class="btn btn-instagram">
+              Instagram
+            </a>
+            <a href="https://www.tiktok.com/@syz.thebrand" target="_blank" rel="noopener noreferrer" class="btn btn-tiktok">
+              TikTok
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section on-paper">
         <div class="container contact-grid">
-          <div class="card reveal">
-            <p class="section-tag">Contact</p>
+          <div class="reveal">
             <h2>Passe à l’action.</h2>
             <p>
               Pour commander, poser une question ou collaborer avec la marque,
@@ -338,7 +336,7 @@
             </p>
           </div>
 
-          <div class="card reveal delay-1">
+          <div class="contact-links reveal delay-1">
             <a href="https://wa.me/21653768087" class="contact-link">
               WhatsApp : +216 53 768 087
             </a>
@@ -349,9 +347,9 @@
         </div>
       </section>
 
-      <section class="section bottom-order-section">
+      <!-- FINAL CTA -->
+      <section class="section on-paper bottom-order-section">
         <div class="container bottom-order-box reveal">
-          <p class="section-tag">Ready for your next chapter?</p>
           <h2>Commander maintenant</h2>
           <p>
             Ton prochain niveau commence avec une décision. Prix :
@@ -359,16 +357,14 @@
           </p>
 
           <div class="bottom-order-actions">
-            <a href="order/order.html" class="btn btn-primary">
-              Aller à la page commande
-            </a>
+            <a href="order/order.html" class="btn btn-primary">Aller à la page commande</a>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>© 2026 SYZ — My Plot Twist<br>créer par BMS</p>
+      <p>© 2026 SYZ — My Plot Twist<br />créé par BMS</p>
     </footer>
 
     <script src="js/main.js"></script>
